@@ -1,0 +1,2 @@
+1. Se indico que el limite de entradas por compuerta puede ser hasta maximo 20, es decir, no se haran pruebas mayores a 20 entradas
+2. Al ampliar el proyecto una semana, este no puede ser editado despues de las 11:55 del dia de entrega 
